@@ -68,3 +68,10 @@ Si se tiene algún inconveniente con la ejecución, asegúrarse de que las varia
 
 
 ---
+
+1. Se crea la estructura básica del proyecto, se crea la carpeta static.
+
+2. Se añade el código para el Tic Tac Toe.
+
+**Nota:** Para verlo funcionando se debe agregar la dependencia starter-web
+
